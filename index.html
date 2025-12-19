@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bolu Susu Lembang - Beranda</title>
+
+    <!-- Favicon FIX -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            maxHeight: {
+              '90vh': '90vh',
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <div class="flex items-center gap-3">
+          <a href="index.html"
+            ><img src="images/logo.png" alt="Logo" class="w-16 ml-16"
+          /></a>
+        </div>
+        <nav>
+          <ul
+            class="hidden md:flex gap-10 font-semibold text-gray-500 text-sm tracking-wide"
+          >
+            <li>
+              <a
+                href="index.html"
+                class="text-black font-semibold border-b-2 border-[#94B4C1] pb-1"
+                >BERANDA</a
+              >
+            </li>
+            <li>
+              <a href="produk.html" class="text-gray-700 hover:text-black"
+                >PRODUK</a
+              >
+            </li>
+            <li>
+              <a href="tentang.html" class="text-gray-700 hover:text-black"
+                >TENTANG KAMI</a
+              >
+            </li>
+            <li>
+              <a href="kontak.html" class="text-gray-700 hover:text-black"
+                >PESAN BANYAK & KONTAK</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Banner -->
+    <section class="relative w-full overflow-hidden">
+      <img
+        src="images/home.png"
+        class="w-full h-[500px] md:h-[650px] object-cover"
+      />
+
+      <div class="absolute inset-0 flex items-center justify-center">
+        <a
+          href="kontak.html"
+          class="bg-[#DE7F56] text-white font-bold text-xl md:text-2xl px-10 md:px-14 py-4 md:py-5 rounded-[12px] shadow-lg shadow-orange-200/40 hover:scale-105 hover:shadow-orange-300/60 transition-all duration-300"
+        >
+          PESAN BANYAK
+        </a>
+      </div>
+    </section>
+
+    <!-- Produk Pilihan -->
+    <section class="container mx-auto px-4 py-12">
+      <h2
+        class="text-2xl font-bold text-gray-700 hover:text-black mb-8 text-center"
+      >
+        <a href="produk.html">PRODUK PILIHAN</a>
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Produk 1 -->
+        <div
+          class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col transition-transform duration-300 hover:scale-105"
+        >
+          <!-- HOVER CUMA DI GAMBAR -->
+          <div class="relative group w-full h-[250px] overflow-hidden">
+            <!-- GAMBAR = LINK -->
+            <a href="produk-detail.html" class="block w-full h-full">
+              <img
+                src="images/bolucoklat.png"
+                alt="Bolu Gulung Susu Rasa Cokelat"
+                class="w-full h-full object-contain bg-white"
+              />
+            </a>
+
+            <!-- QUICK VIEW BAR (ASLI STYLE) -->
+            <button
+              onclick="event.stopPropagation(); openQuickView('cokelat')"
+              class="absolute bottom-0 left-0 w-full bg-[#446084] text-white text-sm font-semibold py-3 opacity-0 translate-y-full group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"
+            >
+              QUICK VIEW
+            </button>
+          </div>
+
+          <!-- Bagian bawah card (tidak terkena hover quick view) -->
+          <div class="p-4 flex flex-col flex-grow">
+            <h3 class="font-bold text-lg mb-2 flex-grow">
+              Bolu Gulung Susu Rasa Cokelat
+            </h3>
+            <p class="text-green-700 font-bold">Rp46.000</p>
+            <button
+              class="mt-3 bg-green-700 text-white py-2 px-4 rounded hover:bg-green-800 transition w-full"
+            >
+              Pesan Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div
+          class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col transition-transform duration-300 hover:scale-105"
+        >
+          <div class="relative group w-full h-[250px] overflow-hidden">
+            <!-- GAMBAR = LINK -->
+            <a href="produk-detail.html" class="block w-full h-full">
+              <img
+                src="images/kiesme.png"
+                alt="kiesme"
+                class="w-full h-full object-contain bg-white"
+              />
+            </a>
+
+            <span
+              class="absolute top-2 right-2 bg-red-500 text-white px-2 py-1 rounded text-sm font-bold"
+              >50% OFF</span
+            >
+            <!-- QUICK VIEW BAR (ASLI STYLE) -->
+            <button
+              onclick="event.stopPropagation(); openQuickView('kiesme')"
+              class="absolute bottom-0 left-0 w-full bg-[#446084] text-white text-sm font-semibold py-3 opacity-0 translate-y-full group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"
+            >
+              QUICK VIEW
+            </button>
+          </div>
+          <div class="p-4 flex flex-col flex-grow">
+            <h3 class="font-bold text-lg mb-2 flex-grow">Kies Me</h3>
+            <p class="text-gray-500 line-through">Rp50.000</p>
+            <p class="text-green-700 font-bold">Rp25.000</p>
+            <button
+              class="mt-3 bg-green-700 text-white py-2 px-4 rounded hover:bg-green-800 transition w-full"
+            >
+              Pesan Sekarang
+            </button>
+          </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div
+          class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col transition-transform duration-300 hover:scale-105"
+        >
+          <div class="relative group w-full h-[250px] overflow-hidden">
+            <!-- GAMBAR = LINK -->
+            <a href="produk-detail.html" class="block w-full h-full">
+              <img
+                src="images/bolukeju.png"
+                alt="Bolu Gulung Susu Rasa keju"
+                class="w-full h-full object-contain bg-white"
+              />
+            </a>
+
+            <!-- QUICK VIEW BAR (ASLI STYLE) -->
+            <button
+              onclick="event.stopPropagation(); openQuickView('keju')"
+              class="absolute bottom-0 left-0 w-full bg-[#446084] text-white text-sm font-semibold py-3 opacity-0 translate-y-full group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"
+            >
+              QUICK VIEW
+            </button>
+          </div>
+          <div class="p-4 flex flex-col flex-grow">
+            <h3 class="font-bold text-lg mb-2 flex-grow">
+              Bolu Gulung Rasa Keju
+            </h3>
+            <p class="text-green-700 font-bold">Rp46.000</p>
+            <button
+              class="mt-3 bg-green-700 text-white py-2 px-4 rounded hover:bg-green-800 transition w-full"
+            >
+              Pesan Sekarang
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-900 text-white py-8">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-4 md:mb-0">
+            <h2 class="text-xl font-bold">Bolu Susu Lembang</h2>
+            <p class="mt-2">© 2023 Bolu Susu Lembang. All rights reserved.</p>
+          </div>
+          <div class="flex space-x-4">
+            <a href="#" class="text-white hover:text-gray-300"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="text-white hover:text-gray-300"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="text-white hover:text-gray-300"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="text-white hover:text-gray-300"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div
+      id="quickViewModal"
+      class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden"
+    >
+      <div
+        class="bg-white rounded-lg shadow-xl max-w-4xl w-full mx-4 max-h-[90vh] overflow-hidden"
+      >
+        <div class="flex flex-col md:flex-row">
+          <!-- Product Image -->
+          <div class="md:w-1/2 p-6 flex items-center justify-center bg-gray-50">
+            <img
+              id="modalProductImage"
+              src=""
+              alt=""
+              class="w-full h-auto max-h-80 object-contain"
+            />
+          </div>
+
+          <!-- Product Info -->
+          <div class="md:w-1/2 p-6 overflow-y-auto">
+            <div class="flex justify-between items-start mb-4">
+              <h3
+                id="modalProductName"
+                class="text-2xl font-bold text-green-800"
+              ></h3>
+              <button
+                onclick="closeQuickView()"
+                class="text-gray-500 hover:text-gray-700"
+              >
+                <i class="fas fa-times text-xl"></i>
+              </button>
+            </div>
+
+            <div class="mb-4">
+              <p
+                id="modalProductPrice"
+                class="text-2xl font-bold text-green-700"
+              ></p>
+              <p
+                id="modalProductOriginalPrice"
+                class="text-gray-500 line-through"
+              ></p>
+            </div>
+
+            <div class="mb-6">
+              <h4 class="font-bold text-gray-800 mb-2">Deskripsi Produk</h4>
+              <p id="modalProductDescription" class="text-gray-600"></p>
+            </div>
+
+            <div class="mb-6">
+              <h4 class="font-bold text-gray-800 mb-2">Informasi Produk</h4>
+              <ul class="text-gray-600 space-y-1">
+                <li>
+                  <span class="font-medium">Berat:</span>
+                  <span id="modalProductWeight"></span>
+                </li>
+                <li>
+                  <span class="font-medium">Ukuran:</span>
+                  <span id="modalProductSize"></span>
+                </li>
+                <li>
+                  <span class="font-medium">Kadaluarsa:</span>
+                  <span id="modalProductExpiry"></span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mb-6">
+              <h4 class="font-bold text-gray-800 mb-2">Jumlah</h4>
+              <div class="flex items-center">
+                <button
+                  onclick="decreaseQuantity()"
+                  class="bg-gray-200 text-gray-700 w-8 h-8 rounded-l-md flex items-center justify-center hover:bg-gray-300"
+                >
+                  <i class="fas fa-minus"></i>
+                </button>
+                <input
+                  type="number"
+                  id="quantity"
+                  value="1"
+                  min="1"
+                  class="w-16 h-8 text-center border-t border-b border-gray-300"
+                />
+                <button
+                  onclick="increaseQuantity()"
+                  class="bg-gray-200 text-gray-700 w-8 h-8 rounded-r-md flex items-center justify-center hover:bg-gray-300"
+                >
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex space-x-3">
+              <button
+                class="flex-1 bg-green-700 text-white py-3 px-4 rounded-md hover:bg-green-800 transition font-medium"
+              >
+                <i class="fas fa-shopping-cart mr-2"></i> Tambah ke Keranjang
+              </button>
+              <button
+                class="bg-white border border-green-700 text-green-700 py-3 px-4 rounded-md hover:bg-green-50 transition font-medium"
+              >
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="mt-4 flex items-center text-sm text-gray-600">
+              <i class="fas fa-shield-alt text-green-600 mr-2"></i>
+              <span>Pembayaran aman 100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Data produk
+      const products = {
+        cokelat: {
+          name: 'Bolu Gulung Susu Rasa Cokelat',
+          price: 'Rp46.000',
+          originalPrice: '',
+          image: 'images/bolucoklat.png',
+          description:
+            'Bolu gulung dengan rasa cokelat susu yang lezat. Terbuat dari bahan-bahan pilihan berkualitas tinggi, memberikan tekstur yang lembut dan rasa yang nikmat. Cocok untuk dinikmati sebagai teman minum teh atau kopi.',
+          weight: '300 gram',
+          size: '20cm x 10cm',
+          expiry: '3 hari',
+        },
+        kiesme: {
+          name: 'Kies Me',
+          price: 'Rp25.000',
+          originalPrice: 'Rp50.000',
+          image: 'images/kiesme.png',
+          description:
+            'Kue keju dengan lapisan cokelat yang lezat. Perpaduan sempurna antara keju yang gurih dan cokelat yang manis, menciptakan sensasi rasa yang unik dan memanjakan lidah.',
+          weight: '250 gram',
+          size: '15cm x 15cm',
+          expiry: '4 hari',
+        },
+        keju: {
+          name: 'Bolu Gulung Rasa Keju',
+          price: 'Rp46.000',
+          originalPrice: '',
+          image: 'images/bolukeju.png',
+          description:
+            'Bolu gulung dengan taburan keju spesial yang melimpah. Keju berkualitas tinggi memberikan rasa gurih yang khas, dipadukan dengan bolu yang lembut dan empuk.',
+          weight: '300 gram',
+          size: '20cm x 10cm',
+          expiry: '3 hari',
+        },
+      };
+
+      // Fungsi untuk membuka modal Quick View
+      function openQuickView(productId) {
+        const product = products[productId];
+
+        // Isi data produk ke modal
+        document.getElementById('modalProductImage').src = product.image;
+        document.getElementById('modalProductImage').alt = product.name;
+        document.getElementById('modalProductName').textContent = product.name;
+        document.getElementById('modalProductPrice').textContent =
+          product.price;
+        document.getElementById('modalProductOriginalPrice').textContent =
+          product.originalPrice;
+        document.getElementById('modalProductDescription').textContent =
+          product.description;
+        document.getElementById('modalProductWeight').textContent =
+          product.weight;
+        document.getElementById('modalProductSize').textContent = product.size;
+        document.getElementById('modalProductExpiry').textContent =
+          product.expiry;
+
+        // Reset quantity
+        document.getElementById('quantity').value = 1;
+
+        // Tampilkan modal
+        document.getElementById('quickViewModal').classList.remove('hidden');
+        document.body.style.overflow = 'hidden'; // Mencegah scroll saat modal terbuka
+      }
+
+      // Fungsi untuk menutup modal Quick View
+      function closeQuickView() {
+        document.getElementById('quickViewModal').classList.add('hidden');
+        document.body.style.overflow = 'auto'; // Aktifkan kembali scroll
+      }
+
+      // Fungsi untuk menambah quantity
+      function increaseQuantity() {
+        const quantityInput = document.getElementById('quantity');
+        const currentValue = parseInt(quantityInput.value);
+        quantityInput.value = currentValue + 1;
+      }
+
+      // Fungsi untuk mengurangi quantity
+      function decreaseQuantity() {
+        const quantityInput = document.getElementById('quantity');
+        const currentValue = parseInt(quantityInput.value);
+        if (currentValue > 1) {
+          quantityInput.value = currentValue - 1;
+        }
+      }
+
+      // Tutup modal saat klik di luar modal
+      window.onclick = function (event) {
+        const modal = document.getElementById('quickViewModal');
+        if (event.target == modal) {
+          closeQuickView();
+        }
+      };
+    </script>
+  </body>
+</html>

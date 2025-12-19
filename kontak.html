@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bolu Susu Lembang - Pesan Banyak & Kontak</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <div class="flex items-center gap-3">
+          <a href="index.html"
+            ><img src="images/logo.png" alt="Logo" class="w-16 ml-16"
+          /></a>
+        </div>
+        <nav>
+          <ul
+            class="hidden md:flex gap-10 font-semibold text-gray-500 text-sm tracking-wide"
+          >
+            <li>
+              <a class="text-gray-700 hover:text-black" href="index.html"
+                >BERANDA</a
+              >
+            </li>
+            <li>
+              <a href="produk.html" class="text-gray-700 hover:text-black"
+                >PRODUK</a
+              >
+            </li>
+            <li>
+              <a href="tentang.html" class="text-gray-700 hover:text-black"
+                >TENTANG KAMI</a
+              >
+            </li>
+            <li>
+              <a
+                href="kontak.html"
+                class="text-black font-semibold border-b-2 border-[#94B4C1] pb-1"
+                >PESAN BANYAK & KONTAK</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+      <div
+        class="max-w-4xl mx-auto bg-white rounded-lg shadow-md overflow-hidden"
+      >
+        <!-- Product Image Section -->
+        <div class="relative">
+          <img
+            src="images/kontak.png"
+            alt="Bolu Susu Lembang"
+            class="w-full h-80 object-cover"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-50"
+          ></div>
+          <div class="absolute bottom-0 left-0 right-0 p-8 text-white">
+            <h2 class="text-3xl font-bold mb-2">
+              MAU Pesan Banyak Bolu Susu Lembang?
+            </h2>
+            <p class="text-lg">
+              Dapatkan harga khusus untuk pemesanan dalam jumlah banyak
+            </p>
+          </div>
+        </div>
+
+        <!-- Form Section -->
+        <div class="p-8">
+          <div class="prose max-w-none">
+            <p class="text-gray-700 mb-6">
+              Apakah kamu ingin Bolu Susu Lembang untuk kebutuhan berbagai
+              kegiatan kamu? Kami menawarkan banyak varian lezat yang dapat
+              dipesan dalam jumlah besar, ideal untuk acara perusahaan, kafe,
+              restoran, dan toko ritel. Dengan bahan-bahan terbaik dan resep
+              yang teruji, Lapis Bogor Sangkuriang tidak hanya memanjakan lidah
+              tetapi juga menambah nilai bagi bisnis kamu.
+            </p>
+            
+            <p class="text-gray-700 mb-6">
+              Hubungi kami untuk mendapatkan penawaran khusus dan solusi
+              pemesanan yang disesuaikan dengan kebutuhan Kamu.
+            </p>
+          </div>
+          <div class="mb-6">
+            <h3 class="text-xl font-bold text-green-800 mb-2">
+              Isi Form di Bawah Ini
+            </h3>
+            <p class="text-gray-600">
+              Cocok untuk acara kantor, ulang tahun, atau acara spesial lainnya.
+              Minimal pemesanan 20 box.
+            </p>
+          </div>
+
+          <form class="space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label
+                  for="kebutuhan"
+                  class="block text-gray-700 font-medium mb-2"
+                  >Kebutuhan*</label
+                >
+                <select
+                  id="kebutuhan"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+                >
+                  <option value="">Pilih kebutuhan</option>
+                  <option value="acara-kantor">Acara Kantor</option>
+                  <option value="ulang-tahun">Ulang Tahun</option>
+                  <option value="pernikahan">Pernikahan</option>
+                  <option value="lainnya">Lainnya</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="nama" class="block text-gray-700 font-medium mb-2"
+                  >Nama Lengkap*</label
+                >
+                <input
+                  type="text"
+                  id="nama"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+                  placeholder="Masukkan nama lengkap"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label for="email" class="block text-gray-700 font-medium mb-2"
+                  >Email*</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+                  placeholder="Masukkan email"
+                />
+              </div>
+
+              <div>
+                <label
+                  for="telepon"
+                  class="block text-gray-700 font-medium mb-2"
+                  >No. Telepon*</label
+                >
+                <input
+                  type="tel"
+                  id="telepon"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+                  placeholder="Masukkan nomor telepon"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label for="jumlah" class="block text-gray-700 font-medium mb-2"
+                  >Jumlah Pesanan*</label
+                >
+                <input
+                  type="number"
+                  id="jumlah"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+                  placeholder="Masukkan jumlah pesanan"
+                />
+              </div>
+
+              <div>
+                <label
+                  for="tanggal"
+                  class="block text-gray-700 font-medium mb-2"
+                  >Tanggal Pengiriman*</label
+                >
+                <input
+                  type="date"
+                  id="tanggal"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="pesan" class="block text-gray-700 font-medium mb-2"
+                >Pesan Tambahan</label
+              >
+              <textarea
+                id="pesan"
+                rows="3"
+                class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
+                placeholder="Masukkan pesan tambahan (opsional)"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-green-700 text-white py-3 px-4 rounded-md hover:bg-green-800 transition font-medium"
+            >
+              KIRIM PESAN
+            </button>
+          </form>
+        </div>
+
+        <!-- Info Section -->
+        <div class="bg-green-50 p-6 border-t border-green-100">
+          <div class="flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+              <h3 class="font-bold text-green-800 mb-2">Butuh Bantuan?</h3>
+              <p class="text-gray-600 text-sm">
+                Hubungi kami untuk informasi lebih lanjut
+              </p>
+            </div>
+            <div class="flex items-center space-x-4">
+              <div class="flex items-center">
+                <i class="fas fa-phone-alt text-green-700 mr-2"></i>
+                <span class="text-green-700 font-medium">(022) 12345678</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fab fa-whatsapp text-green-700 mr-2"></i>
+                <span class="text-green-700 font-medium">0812-3456-7890</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Additional Info -->
+      <div class="max-w-4xl mx-auto mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-lg shadow-md p-6 text-center">
+          <div
+            class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fas fa-tag text-green-700 text-2xl"></i>
+          </div>
+          <h3 class="font-bold text-lg text-gray-800 mb-2">Harga Khusus</h3>
+          <p class="text-gray-600">
+            Dapatkan diskon khusus untuk pemesanan dalam jumlah banyak
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 text-center">
+          <div
+            class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fas fa-truck text-green-700 text-2xl"></i>
+          </div>
+          <h3 class="font-bold text-lg text-gray-800 mb-2">Gratis Ongkir</h3>
+          <p class="text-gray-600">
+            Pengiriman gratis untuk area Bandung dan sekitarnya
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 text-center">
+          <div
+            class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fas fa-calendar-check text-green-700 text-2xl"></i>
+          </div>
+          <h3 class="font-bold text-lg text-gray-800 mb-2">Fleksibel</h3>
+          <p class="text-gray-600">
+            Bisa pesan jauh-jauh hari sesuai kebutuhan acara Anda
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-green-900 text-white py-8">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-4 md:mb-0">
+            <h2 class="text-xl font-bold">Bolu Susu Lembang</h2>
+            <p class="mt-2">© 2023 Bolu Susu Lembang. All rights reserved.</p>
+          </div>
+          <div class="flex space-x-4">
+            <a href="#" class="text-white hover:text-gray-300"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="text-white hover:text-gray-300"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="text-white hover:text-gray-300"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="text-white hover:text-gray-300"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
